@@ -1,5 +1,5 @@
 * bounds are in the format `(begin, end)`, such that the relevant 0-indexed indices are `begin <= i < end`
 * `qrbounds` are the bounds of the S-W match indexing sites of the query sequence
 * `glbounds` are the bounds of the S-W match indexing sites of the GL sequence
-* `k_v_min` is the min of the right hand qrbound across the GL matches, max is the corresponding max [link](https://github.com/psathyrella/partis/blob/8790c573f779315a3d30fb0c71e840aa85a3a593/python/waterer.py#L845). Thus they are the range of query indices for which we are uncertain of where a germline match ends.
-* A `k_d` is the (query index of the end of the D match) - (query index of the end of the V match for the best V) [link](https://github.com/psathyrella/partis/blob/8790c573f779315a3d30fb0c71e840aa85a3a593/python/waterer.py#L854). `k_v_min` and `k_v_max` are thus what you would expect. 
+* `k_v_min` is the min of the right hand qrbound across the GL matches, max is the corresponding max [[link]](https://github.com/psathyrella/partis/blob/8790c573f779315a3d30fb0c71e840aa85a3a593/python/waterer.py#L845). Thus they are the range of query indices for which we are uncertain of where a germline match ends.
+* A `k_d` is the (query index of the end of the D match) - (query index of the end of the V match for the best V) [[link]](https://github.com/psathyrella/partis/blob/8790c573f779315a3d30fb0c71e840aa85a3a593/python/waterer.py#L854). `k_v_min` and `k_v_max` are thus what you would expect. 
